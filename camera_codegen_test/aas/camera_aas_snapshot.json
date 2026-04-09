@@ -1,0 +1,78 @@
+{
+  "asset": {
+    "assetId": "urn:factory:asset:camera-b",
+    "assetType": "camera",
+    "agentId": "camera-agent-b",
+    "description": "Laptop integrated camera test agent"
+  },
+  "network": {
+    "brokerHost": "163.180.121.59",
+    "brokerPort": 1883
+  },
+  "topics": {
+    "taskTopic": "factory/tasks/assign/camera-agent-b",
+    "resultTopic": "factory/tasks/result/camera-agent-b",
+    "statusTopic": "factory/agents/camera-agent-b/status",
+    "heartbeatTopic": "factory/agents/camera-agent-b/heartbeat"
+  },
+  "skills": [
+    {
+      "skillId": "capture_image",
+      "description": "Capture one image from local camera index 0 and save to disk",
+      "inputs": {
+        "cameraIndex": "int",
+        "outputDir": "str"
+      },
+      "outputs": {
+        "imagePath": "str"
+      }
+    },
+    {
+      "skillId": "detect_red_object",
+      "description": "Detect the largest red object in an image and return center pixel coordinates",
+      "inputs": {
+        "imagePath": "str"
+      },
+      "outputs": {
+        "detected": "bool",
+        "centerX": "int",
+        "centerY": "int",
+        "bbox": "list[int]"
+      }
+    },
+    {
+      "skillId": "capture_and_detect",
+      "description": "Capture an image and immediately detect the largest red object",
+      "inputs": {
+        "cameraIndex": "int",
+        "outputDir": "str"
+      },
+      "outputs": {
+        "imagePath": "str",
+        "detected": "bool",
+        "centerX": "int",
+        "centerY": "int",
+        "bbox": "list[int]"
+      }
+    }
+  ],
+  "messageContext": {
+    "taskPayload": {
+      "taskId": "string",
+      "skillId": "string",
+      "params": "object"
+    },
+    "resultPayload": {
+      "taskId": "string",
+      "agentId": "string",
+      "skillId": "string",
+      "status": "SUCCESS | FAILED",
+      "result": "object"
+    }
+  },
+  "constraints": {
+    "runtime": "python",
+    "cameraSource": "local laptop webcam",
+    "dependencies": ["opencv-python", "paho-mqtt", "numpy"]
+  }
+}

@@ -1,0 +1,18 @@
+Use the aas_mqtt_codegen skill.
+
+Read:
+/home/khu/.openclaw/workspace/camera_codegen_test/contracts/camera_runtime_contract.json
+
+Use template:
+/home/khu/.openclaw/workspace/skills/aas_mqtt_codegen/templates/camera_agent_template.py
+
+Generate exactly one file:
+/home/khu/.openclaw/workspace/camera_codegen_test/generated/camera_agent_v2.py
+
+Rules:
+- Fill placeholders from the runtime contract only.
+- Do not invent new skills.
+- Build SKILL_MAP only from the listed skills.
+- Keep the result, status, and heartbeat topics exactly as given.
+- Keep comments minimal.
+- After writing the file, reply with exactly: DONE

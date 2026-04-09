@@ -1,0 +1,25 @@
+You are generating production-like integration code for a single physical camera agent.
+
+Read the file:
+/home/khu/.openclaw/workspace/camera_codegen_test/aas/camera_aas_snapshot.json
+
+Generate exactly one Python file at:
+/home/khu/.openclaw/workspace/camera_codegen_test/generated/camera_agent.py
+
+Requirements:
+1. The program must connect to the MQTT broker and subscribe to the task topic.
+2. It must publish status and heartbeat messages.
+3. It must implement the skills defined in the AAS snapshot:
+   - capture_image
+   - detect_red_object
+   - capture_and_detect
+4. It must map each skillId to a local Python function through a SKILL_MAP dictionary.
+5. It must use the laptop webcam (camera index default 0).
+6. It must save captured images under /home/khu/.openclaw/workspace/camera_codegen_test/generated/captures/
+7. It must publish execution results to the configured result topic in JSON.
+8. It must fail safely if camera access fails or if no red object is detected.
+9. It must include clear comments and be directly runnable.
+10. Do not create placeholder pseudocode. Write complete runnable Python code.
+
+After writing the file, stop and respond with exactly:
+DONE

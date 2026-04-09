@@ -1,0 +1,51 @@
+{
+  "idShort": "<ASSET_ID>",
+  "id": "<UNIQUE_ID_URI>",
+  "kind": "Instance",
+  "submodelElements": [
+    {
+      "idShort": "Skills",
+      "value": [
+        {
+          "idShort": "<SKILL_NAME>",
+          "valueType": "xs:string",
+          "value": "<SKILL_DESCRIPTION>",
+          "modelType": "Property"
+        }
+      ],
+      "modelType": "SubmodelElementCollection"
+    },
+    {
+      "idShort": "Status",
+      "value": [
+        {
+          "idShort": "OperationalState",
+          "valueType": "xs:string",
+          "value": "Idle",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "LastUpdateTime",
+          "valueType": "xs:string",
+          "value": "<ISO_TIMESTAMP>",
+          "modelType": "Property"
+        }
+      ],
+      "modelType": "SubmodelElementCollection"
+    },
+    {
+      "idShort": "AttachedGripper",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "<GRIPPER_NAME>"
+        }
+      ],
+      "modelType": "SubmodelElementCollection"
+    }
+  ],
+  "administrativeInformation": {
+    "assetKind": "Type",
+    "editable": true
+  }
+}

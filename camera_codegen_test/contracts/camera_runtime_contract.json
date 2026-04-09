@@ -1,0 +1,26 @@
+{
+  "agent": {
+    "agentId": "camera-agent-b",
+    "assetId": "urn:factory:asset:camera-b",
+    "assetType": "camera"
+  },
+  "network": {
+    "brokerHost": "163.180.121.59",
+    "brokerPort": 1883
+  },
+  "topics": {
+    "taskTopic": "factory/tasks/assign/camera-agent-b",
+    "resultTopic": "factory/tasks/result/camera-agent-b",
+    "statusTopic": "factory/agents/camera-agent-b/status",
+    "heartbeatTopic": "factory/agents/camera-agent-b/heartbeat"
+  },
+  "skills": [
+    "capture_image",
+    "detect_red_object",
+    "capture_and_detect"
+  ],
+  "constraints": {
+    "defaultCameraIndex": 0,
+    "capturesDir": "/home/khu/.openclaw/workspace/camera_codegen_test/generated/captures"
+  }
+}

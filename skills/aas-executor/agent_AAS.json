@@ -1,0 +1,57 @@
+{
+  "idShort": "UR3_02",
+  "id": "https://example.com/ids/sm/6481_2032_6052_3700",
+  "kind": "Instance",
+  "submodelElements": [
+    {
+      "idShort": "Skills",
+      "value": [
+        {
+          "idShort": "MoveToPosition",
+          "valueType": "xs:string",
+          "value": "Moves the robot arm to a specified 3D position using Cartesian or joint coordinates",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "ExecuteTrajectory",
+          "valueType": "xs:string",
+          "value": "Executes a predefined motion trajectory from start to end via multiple waypoints",
+          "modelType": "Property"
+        }
+      ],
+      "modelType": "SubmodelElementCollection"
+    },
+    {
+      "idShort": "Status",
+      "value": [
+        {
+          "idShort": "OperationalState",
+          "valueType": "xs:string",
+          "value": "Idle",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "LastUpdateTime",
+          "valueType": "xs:string",
+          "value": "2025-06-16T00:24:41.139031Z",
+          "modelType": "Property"
+        }
+      ],
+      "modelType": "SubmodelElementCollection"
+    },
+    {
+      "idShort": "AttachedGripper",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Gripper_2F85_02"
+        }
+      ],
+      "modelType": "SubmodelElementCollection"
+    }
+  ],
+  "administrativeInformation": {
+    "assetKind": "Instance",
+    "editable": true
+  }
+}
